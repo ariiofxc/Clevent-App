@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "262445472714",
+    "project_id": "clevent-app-604ed",
+    "storage_bucket": "clevent-app-604ed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262445472714:android:2e1157e928546e2e070d33",
+        "android_client_info": {
+          "package_name": "com.clevent.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM-p5WNbxl7VP_7kHa59-71ZdCWKgYesM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
